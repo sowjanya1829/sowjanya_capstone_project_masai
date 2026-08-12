@@ -33,6 +33,3 @@ Thumbs.db
 
 # Hugging Face/model cache
 .cache/
-
-#ChromaDB
-chroma_db/
